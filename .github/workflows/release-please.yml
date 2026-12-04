@@ -1,0 +1,38 @@
+name: release-please
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  release-please:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: googleapis/release-please-action@v4
+        id: release
+
+      - uses: actions/checkout@v4
+        if: ${{ steps.release.outputs.release_created }}
+
+      - uses: actions/setup-dotnet@v4
+        if: ${{ steps.release.outputs.release_created }}
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Build the mod and attach the zip to the release
+        if: ${{ steps.release.outputs.release_created }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.release.outputs.tag_name }}
+        run: |
+          name="${GITHUB_REPOSITORY#*/}"
+          zip="$name-${TAG#v}.zip"
+          dotnet build -c Release
+          mkdir -p "build/$name"
+          cp bin/Release/netstandard2.0/PickupRange.dll README.md LICENSE CHANGELOG.md "build/$name/"
+          (cd build && zip -r "../$zip" "$name")
+          gh release upload "$TAG" "$zip" --clobber
