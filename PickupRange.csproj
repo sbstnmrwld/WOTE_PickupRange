@@ -3,8 +3,8 @@
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
     <AssemblyName>PickupRange</AssemblyName>
-    <Authors>sbstnmrwld aka tpnx</Authors>
-    <Company>sbstnmrwld aka tpnx</Company>
+    <Authors>tpnx</Authors>
+    <Company>tpnx</Company>
     <Version>$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)/version.txt').Trim())</Version>
     <DebugType>none</DebugType>
   </PropertyGroup>
