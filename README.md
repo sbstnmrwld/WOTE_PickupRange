@@ -2,6 +2,8 @@
 
 ![WOTE_PickupRange](https://raw.githubusercontent.com/sbstnmrwld/WOTE_PickupRange/main/docs/banner.jpg)
 
+**[Download on Nexus Mods](https://www.nexusmods.com/wieldersoftheessence/mods/2)** · [GitHub releases](https://github.com/sbstnmrwld/WOTE_PickupRange/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
+
 Larger pickup range for **Wielders of the Essence**, as a [BepInEx](https://github.com/BepInEx/BepInEx) plugin.
 
 Less running after loot. Your character collects pickups from much further away, 10 times the normal range by default.
@@ -23,21 +25,27 @@ You change the factor in `BepInEx\config\pickuprange.cfg`, which is created when
 
 ## Installation
 
+### With Vortex
+
+1. Manage the game with the [Wielders of the Essence Vortex Extension](https://www.nexusmods.com/site/mods/2684). It installs BepInEx.
+2. Download the mod from [Nexus Mods](https://www.nexusmods.com/wieldersoftheessence/mods/2) or `WOTE_PickupRange-<version>.zip` from the [latest release](https://github.com/sbstnmrwld/WOTE_PickupRange/releases/latest).
+3. Install it in Vortex and deploy.
+
+### Manual
+
 1. Extract BepInEx into the game folder, next to `wielders-of-the-essence.exe`.
-2. Download `WOTE_PickupRange-<version>.zip` from the [latest release](https://github.com/sbstnmrwld/WOTE_PickupRange/releases/latest) and extract it into
-   `wielders-of-the-essence\BepInEx\plugins\`
-   (create the `plugins` folder if it does not exist).
-3. Start the game.
+2. Download `WOTE_PickupRange-<version>.zip` from the [latest release](https://github.com/sbstnmrwld/WOTE_PickupRange/releases/latest).
+3. Extract it into `wielders-of-the-essence\BepInEx\plugins\` (create the `plugins` folder if it does not exist).
 
-With Vortex and the [Wielders of the Essence Vortex Extension](https://www.nexusmods.com/site/mods/2684), install the zip as a mod and deploy instead.
+Start the game.
 
-To uninstall, delete the `WOTE_PickupRange` folder.
+To uninstall, remove the mod in Vortex or delete the `WOTE_PickupRange` folder.
 
 ## How it works
 
 The game asks `Player.PlayerActor.AttractRadius` how far your character attracts pickups. The plugin patches that property with Harmony and multiplies the result. No game files are changed.
 
-## Limitations
+## Known limitations
 
 - With a high factor, many pickups move at the same time. Lower the factor if the game stutters.
 - A game update can rename the patched property. The mod then does nothing and writes an error to `BepInEx\LogOutput.log`.
