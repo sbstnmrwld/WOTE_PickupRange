@@ -1,5 +1,7 @@
 # WOTE_PickupRange
 
+![WOTE_PickupRange](https://raw.githubusercontent.com/sbstnmrwld/WOTE_PickupRange/main/docs/banner.jpg)
+
 Larger pickup range for **Wielders of the Essence**, as a [BepInEx](https://github.com/BepInEx/BepInEx) plugin.
 
 Less running after loot. Your character collects pickups from much further away, 10 times the normal range by default.
@@ -44,7 +46,8 @@ This mod was made by sbstnmrwld with the help of AI: [Claude Code](https://claud
 
 - **AI-generated:** the C# code, the analysis of the game's code and this README, written by Claude based on sbstnmrwld's design and requests.
 - **Done by a human:** the feature design, decisions and testing in the game, all by sbstnmrwld.
-- **Not included:** AI-generated images, audio, voices or models. The mod only uses the game's own data and visuals.
+- **Images:** the banner at the top of this README and the header and title images of the mod page were created with Claude Code: a drawn emblem and text over a blurred game screenshot.
+- **Not included:** the mod files contain no AI-generated images, audio, voices or models. The mod only uses the game's own data and visuals.
 
 Commits made with AI help name Claude as co-author.
 
