@@ -1,8 +1,8 @@
 # WOTE_PickupRange
 
-![WOTE_PickupRange](https://raw.githubusercontent.com/sbstnmrwld/WOTE_PickupRange/main/docs/banner.jpg)
+![WOTE_PickupRange](https://raw.githubusercontent.com/tpnx/WOTE_PickupRange/main/docs/banner.jpg)
 
-**[Download on Nexus Mods](https://www.nexusmods.com/wieldersoftheessence/mods/2)** · [GitHub releases](https://github.com/sbstnmrwld/WOTE_PickupRange/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
+**[Download on Nexus Mods](https://www.nexusmods.com/wieldersoftheessence/mods/2)** · [GitHub releases](https://github.com/tpnx/WOTE_PickupRange/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
 
 Larger pickup range for **Wielders of the Essence**, as a [BepInEx](https://github.com/BepInEx/BepInEx) plugin.
 
@@ -28,13 +28,13 @@ You change the factor in `BepInEx\config\pickuprange.cfg`, which is created when
 ### With Vortex
 
 1. Manage the game with the [Wielders of the Essence Vortex Extension](https://www.nexusmods.com/site/mods/2684). It installs BepInEx.
-2. Download the mod from [Nexus Mods](https://www.nexusmods.com/wieldersoftheessence/mods/2) or `WOTE_PickupRange-<version>.zip` from the [latest release](https://github.com/sbstnmrwld/WOTE_PickupRange/releases/latest).
+2. Download the mod from [Nexus Mods](https://www.nexusmods.com/wieldersoftheessence/mods/2) or `WOTE_PickupRange-<version>.zip` from the [latest release](https://github.com/tpnx/WOTE_PickupRange/releases/latest).
 3. Install it in Vortex and deploy.
 
 ### Manual
 
 1. Extract BepInEx into the game folder, next to `wielders-of-the-essence.exe`.
-2. Download `WOTE_PickupRange-<version>.zip` from the [latest release](https://github.com/sbstnmrwld/WOTE_PickupRange/releases/latest).
+2. Download `WOTE_PickupRange-<version>.zip` from the [latest release](https://github.com/tpnx/WOTE_PickupRange/releases/latest).
 3. Extract it into `wielders-of-the-essence\BepInEx\plugins\` (create the `plugins` folder if it does not exist).
 
 Start the game.
@@ -52,10 +52,10 @@ The game asks `Player.PlayerActor.AttractRadius` how far your character attracts
 
 ## AI disclosure
 
-This mod was made by sbstnmrwld aka tpnx with the help of AI: [Claude Code](https://claude.com/claude-code) by Anthropic.
+This mod was made by tpnx with the help of AI: [Claude Code](https://claude.com/claude-code) by Anthropic.
 
-- **AI-generated:** the C# code, the analysis of the game's code and this README, written by Claude based on sbstnmrwld's design and requests.
-- **Done by a human:** the feature design, decisions and testing in the game, all by sbstnmrwld.
+- **AI-generated:** the C# code, the analysis of the game's code and this README, written by Claude based on tpnx's design and requests.
+- **Done by a human:** the feature design, decisions and testing in the game, all by tpnx.
 - **Images:** the banner at the top of this README and the header and title images of the mod page were created with Claude Code: a drawn emblem and text over a blurred game screenshot.
 - **Not included:** the mod files contain no AI-generated images, audio, voices or models. The mod only uses the game's own data and visuals.
 
