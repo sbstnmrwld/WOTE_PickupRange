@@ -4,7 +4,7 @@ using BepInEx;
 using BepInEx.Configuration;
 using HarmonyLib;
 
-[BepInPlugin("pickuprange", "Pickup Range", "1.0.0")] // x-release-please-version
+[BepInPlugin("pickuprange", "Pickup Range", "1.0.1")] // x-release-please-version
 public class PickupRangePlugin : BaseUnityPlugin
 {
     private static ConfigEntry<float> factor;
