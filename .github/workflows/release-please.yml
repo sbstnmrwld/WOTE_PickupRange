@@ -11,6 +11,9 @@ permissions:
 jobs:
   release-please:
     runs-on: ubuntu-latest
+    outputs:
+      release_created: ${{ steps.release.outputs.release_created }}
+      tag_name: ${{ steps.release.outputs.tag_name }}
     steps:
       - uses: googleapis/release-please-action@v4
         id: release
@@ -36,3 +39,11 @@ jobs:
           cp bin/Release/netstandard2.0/PickupRange.dll README.md LICENSE CHANGELOG.md "build/$name/"
           (cd build && zip -r "../$zip" "$name")
           gh release upload "$TAG" "$zip" --clobber
+
+  nexus:
+    needs: release-please
+    if: needs.release-please.outputs.release_created == 'true'
+    uses: ./.github/workflows/nexus.yml
+    with:
+      tag: ${{ needs.release-please.outputs.tag_name }}
+    secrets: inherit
