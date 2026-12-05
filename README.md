@@ -29,6 +29,8 @@ You change the factor in `BepInEx\config\pickuprange.cfg`, which is created when
    (create the `plugins` folder if it does not exist).
 3. Start the game.
 
+With Vortex and the [Wielders of the Essence Vortex Extension](https://www.nexusmods.com/site/mods/2684), install the zip as a mod and deploy instead.
+
 To uninstall, delete the `WOTE_PickupRange` folder.
 
 ## How it works
